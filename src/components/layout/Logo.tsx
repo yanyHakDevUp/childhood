@@ -28,11 +28,11 @@ export function LogoMark({ size = 56, className }: { size?: number; className?: 
 }
 export function Logo({ light }: { light?: boolean }) {
   return (
-    <span className="flex items-center gap-3">
-      <LogoMark />
+    <span className="flex items-center gap-2 sm:gap-3">
+      <LogoMark className="h-11 w-11 shrink-0 sm:h-14 sm:w-14" />
       <span className="flex flex-col leading-none">
-        <span className={`text-2xl font-extrabold leading-[1.5] ${light ? 'text-sun' : 'text-ink'}`}>កាលនៅក្មេង</span>
-        <span className={`-mt-0.5 text-[0.7rem] font-bold uppercase tracking-[0.18em] ${light ? 'text-paper/80' : 'text-coral-deep'}`}>Our Cambodian Childhood</span>
+        <span className={`whitespace-nowrap text-xl font-extrabold leading-[1.5] sm:text-2xl ${light ? 'text-sun' : 'text-ink'}`}>កាលនៅក្មេង</span>
+        <span className={`-mt-0.5 hidden whitespace-nowrap text-[0.7rem] font-bold min-[420px]:block uppercase tracking-[0.18em] ${light ? 'text-paper/80' : 'text-coral-deep'}`}>Our Cambodian Childhood</span>
       </span>
     </span>
   )

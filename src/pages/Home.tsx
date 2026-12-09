@@ -44,7 +44,7 @@ export default function Home() {
         <ul className="grid gap-8 md:grid-cols-3">
           {(s.data ?? []).slice(0, 3).map((st, i) => <li key={st.id}><StoryCard story={st} delay={i * 0.08} /></li>)}
         </ul>
-        <div className="mt-8"><Link to="/stories" className="font-bold text-coral-deep underline underline-offset-4 hover:text-ink">អានរឿងទាំងអស់ →</Link></div>
+        <div className="mt-8"><Link to="/stories" className="inline-flex min-h-11 items-center font-bold text-coral-deep underline underline-offset-4 hover:text-ink">អានរឿងទាំងអស់ →</Link></div>
       </section>
 
       <section className="relative overflow-hidden border-y-[2.5px] border-brown bg-leaf/35 py-20" aria-labelledby="tl-title">

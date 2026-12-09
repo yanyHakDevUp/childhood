@@ -29,7 +29,7 @@ export function SoundPanel() {
         <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
       </button>
       {open && (
-        <div id="sound-panel" role="dialog" aria-label="ការកំណត់សំឡេង" className="paper absolute right-0 z-50 mt-3 w-[min(92vw,24rem)] space-y-3 p-4">
+        <div id="sound-panel" role="dialog" aria-label="ការកំណត់សំឡេង" className="paper fixed inset-x-3 top-[4.5rem] z-50 max-h-[calc(100dvh-6rem)] space-y-3 overflow-y-auto p-4 sm:absolute sm:inset-x-auto sm:right-0 sm:top-auto sm:mt-3 sm:w-[24rem]">
           <div className="flex items-center justify-between">
             <h2 className="text-lg">សំឡេងបីឆានែល</h2>
             <button type="button" className="chip !min-h-10 text-sm" onClick={() => a.stopAll()}>បិទទាំងអស់</button>

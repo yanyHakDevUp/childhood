@@ -13,7 +13,7 @@ export function Timeline({ stops }: { stops: TimelineStop[] }) {
   const cur = stops[active]
   return (
     <div>
-      <div role="tablist" aria-label="ពេលវេលាក្នុងមួយថ្ងៃនៃកុមារភាព" className="relative flex gap-3 overflow-x-auto px-1 pb-4 pt-1 sm:justify-between">
+      <div role="tablist" aria-label="ពេលវេលាក្នុងមួយថ្ងៃនៃកុមារភាព" className="relative flex flex-col gap-2 pb-4 pt-1 sm:flex-row sm:justify-between sm:gap-3">
         <span className="absolute left-6 right-6 top-[2.2rem] hidden h-1 rounded bg-brown/30 sm:block" aria-hidden="true" />
         {stops.map((s, i) => {
           const Icon = icons[s.icon]
@@ -27,9 +27,9 @@ export function Timeline({ stops }: { stops: TimelineStop[] }) {
                 if (e.key === 'ArrowLeft') setActive((i - 1 + stops.length) % stops.length)
               }}
               tabIndex={on ? 0 : -1}
-              className="relative flex min-w-[6.5rem] shrink-0 flex-col items-center gap-2 text-center"
+              className={`relative flex min-h-16 w-full items-center gap-4 rounded-2xl border-2 px-3 py-2 text-left sm:min-h-0 sm:w-auto sm:min-w-[6.5rem] sm:shrink-0 sm:flex-col sm:gap-2 sm:rounded-none sm:border-0 sm:bg-transparent sm:px-0 sm:py-0 sm:text-center ${on ? 'border-brown bg-sun/40' : 'border-brown/30 bg-paper/60'}`}
             >
-              <span className={`flex h-16 w-16 items-center justify-center rounded-full border-[2.5px] border-brown shadow-[3px_3px_0_0_var(--color-brown)] transition-all ${on ? 'scale-110 bg-coral' : 'bg-paper hover:bg-sun'}`}>
+              <span className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-[2.5px] sm:h-16 sm:w-16 border-brown shadow-[3px_3px_0_0_var(--color-brown)] transition-all ${on ? 'scale-110 bg-coral' : 'bg-paper hover:bg-sun'}`}>
                 <Icon className="h-7 w-7 text-ink" aria-hidden="true" />
               </span>
               <span className={`text-sm font-bold leading-snug ${on ? 'text-ink' : ''}`}>{s.time}</span>

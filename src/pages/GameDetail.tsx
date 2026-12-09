@@ -115,7 +115,7 @@ export default function GameDetail() {
           </section>
         </div>
 
-        <aside aria-label="ព័ត៌មានហ្គេម" className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside aria-label="ព័ត៌មានហ្គេម" className="order-first grid gap-6 sm:grid-cols-2 lg:order-none lg:sticky lg:top-24 lg:grid-cols-1 lg:self-start">
           <div className="paper p-6">
             <h2 className="flex items-center gap-2 text-xl"><Users className="h-5 w-5" aria-hidden="true" />ចំនួនអ្នកលេង</h2>
             <p className="mt-1 text-2xl font-bold text-ink">{g.players}</p>
